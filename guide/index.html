@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>은하수 항해사 공략집</title>
+<style>
+:root{--bg:#050b18;--card:#0b1830;--line:#2a4a7a66;--a:#8beaff;--gold:#ffd37e;--t:#e8f3ff;--soft:#a9c3df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 700px at 70% -10%,#16305e 0%,transparent 60%),var(--bg);color:var(--t);font:400 17px/1.75 "Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif;word-break:keep-all}
+a{color:var(--a)}
+.hero{padding:7vh 6vw 4vh;max-width:1180px;margin:auto}
+.hero small{letter-spacing:.3em;color:var(--a);font-weight:700}
+.hero h1{font-size:clamp(34px,6vw,64px);margin:.2em 0 .1em;line-height:1.15}.hero h1 span{color:var(--a)}
+.hero p{color:var(--soft);max-width:760px}
+.go{display:inline-block;margin:10px 10px 0 0;padding:12px 22px;border-radius:12px;background:linear-gradient(180deg,#5fd8ff,#2a9bdc);color:#03101f;font-weight:800;text-decoration:none}
+.go.dark{background:#10243f;color:var(--t);border:1px solid var(--line)}
+nav.toc{position:sticky;top:0;z-index:5;background:#050b18ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px 6vw;display:flex;gap:8px;flex-wrap:wrap}
+nav.toc a{font-size:14px;text-decoration:none;color:var(--soft);padding:5px 11px;border-radius:999px;border:1px solid var(--line)}
+nav.toc a:hover{color:var(--t);border-color:var(--a)}
+main{max-width:1180px;margin:auto;padding:0 6vw 10vh}
+h2{font-size:clamp(24px,3vw,32px);margin:9vh 0 2vh;padding-top:2vh;border-top:1px solid var(--line)}h2 b{color:var(--gold);font-size:.7em;letter-spacing:.2em;display:block}
+h3{font-size:21px;margin:5vh 0 1.5vh;color:var(--a)}h3 small{color:var(--soft);font-weight:400;font-size:14px}
+figure{margin:2vh 0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#000}
+figure img{display:block;width:100%;height:auto}figcaption{font-size:14px;color:var(--soft);padding:8px 14px;background:var(--card)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:820px){.two{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;margin:1.5vh 0;font-size:15px;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--gold);font-weight:700;background:#0f2140}
+td small{color:var(--soft)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:2vh 0}
+.box.tip{border-color:#ffd37e66}.box.tip::before{content:"💡 팁";display:block;color:var(--gold);font-weight:800;margin-bottom:4px}
+kbd{display:inline-block;min-width:1.8em;padding:0 .45em;border-radius:7px;background:linear-gradient(180deg,#f4f8ff,#c9d7ea);color:#0a1830;font:800 .9em sans-serif;text-align:center;box-shadow:0 2px 0 #7f93ad}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.ms{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.ms header{display:flex;gap:12px;align-items:center}.ms .ic{font-size:26px}.ms h4{margin:0;font-size:17px}.ms small{color:var(--soft);font-size:13px}
+.ms .goal{margin:8px 0 4px;font-size:15px}.ms .hard{margin:0 0 4px;font-size:13.5px;color:#ffb38a}
+details{margin-top:6px}summary{cursor:pointer;color:var(--gold);font-weight:700;font-size:14px}
+details[open] summary{margin-bottom:4px}details p{margin:4px 0;font-size:14.5px}.rule{color:var(--soft)}
+ul.clean{padding-left:1.2em}ul.clean li{margin:4px 0}
+footer{color:var(--soft);font-size:13px;text-align:center;padding:6vh 0}
+@media print{body{background:#fff;color:#111;font-size:12.5px}nav.toc,.go{display:none}.hero{padding:0 6vw 10px}.hero p{color:#333}
+ figure,.ms,.box,table{break-inside:avoid;background:#fff;border-color:#bbb}th{background:#eef3fa;color:#114}td small,.ms small,.rule,figcaption{color:#444}figcaption{background:#f4f6fa}
+ h2{border-color:#ccc;margin-top:24px}h3{color:#0a5a8a}summary{color:#8a5a00}.ms .hard{color:#a24a10}.hero small{color:#0a5a8a}.hero h1 span{color:#0a5a8a}a{color:#0a5a8a}
+ .grid{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<header class="hero"><small>HANBIT · 09 · GUIDE</small><h1>은하수 <span>항해사</span> 공략집</h1>
+<p>임무 56개, 우주선 10종, 구역 6곳의 우리 은하를 건너는 길잡이예요. 정답은 「정답·요령 보기」를 눌러야 보이니, 먼저 스스로 해 보고 막힐 때 열어 보세요.</p>
+<a class="go" href="../">🚀 게임 하러 가기</a></header>
+<nav class="toc"><a href="#start">처음 시작</a><a href="#fly">조종하기</a><a href="#hangar">격납고·강화</a><a href="#star">별 받는 법</a><a href="#zones">구역 열기</a><a href="#missions">임무 56개</a><a href="#scope">망원경</a><a href="#cosmic">웜홀·블랙홀</a><a href="#more">그 밖에</a></nav>
+<main>
+<h2 id="start"><b>01 · START</b>처음 시작하기</h2>
+<div class="two"><figure><img src="img/title.webp" alt="첫 화면 — 빈 칸의 「새로 시작」을 눌러요. 칸은 3개라 셋이 따로 할 수 있어요." loading="lazy"><figcaption>첫 화면 — 빈 칸의 「새로 시작」을 눌러요. 칸은 3개라 셋이 따로 할 수 있어요.</figcaption></figure><figure><img src="img/map.webp" alt="나라 고르기 — 지도에서 발사장을 고르면 그 나라에서 발사해요(15곳)." loading="lazy"><figcaption>나라 고르기 — 지도에서 발사장을 고르면 그 나라에서 발사해요(15곳).</figcaption></figure></div>
+<div class="two"><figure><img src="img/talk.webp" alt="처음 만나는 대장 — 대화는 클릭이나 스페이스로 넘겨요." loading="lazy"><figcaption>처음 만나는 대장 — 대화는 클릭이나 스페이스로 넘겨요.</figcaption></figure><figure><img src="img/tour.webp" alt="관제사 하린이 격납고 단추 4개를 짚어 줘요. 「건너뛰기」나 Esc 로 닫을 수 있어요." loading="lazy"><figcaption>관제사 하린이 격납고 단추 4개를 짚어 줘요. 「건너뛰기」나 Esc 로 닫을 수 있어요.</figcaption></figure></div>
+<div class="box">처음 출격할 때는 발사 영화가 한 번 나와요. 그 뒤에는 짧은 발사 장면만 나오고, 설정에서 끄거나 길게 바꿀 수 있어요. 게임은 <b>하루 20분</b>까지 할 수 있어요. 남은 시간은 오른쪽 위에 보여요.</div>
+
+<h2 id="fly"><b>02 · FLY</b>조종하기</h2>
+<figure><img src="img/cockpit.webp" alt="조종석 — 가운데 ◎ 가 목표, 아래가 계기판과 화면 단추예요." loading="lazy"><figcaption>조종석 — 가운데 ◎ 가 목표, 아래가 계기판과 화면 단추예요.</figcaption></figure>
+<table><tr><th>하고 싶은 것</th><th>키보드</th><th>화면 단추(터치)</th></tr>
+<tr><td>기수 돌리기</td><td><kbd>A</kbd> <kbd>D</kbd> 또는 <kbd>←</kbd> <kbd>→</kbd></td><td>◀ ▶</td></tr>
+<tr><td>앞으로 가기</td><td><kbd>W</kbd> 또는 <kbd>↑</kbd></td><td>추진 ▲</td></tr>
+<tr><td>속도 줄이기</td><td><kbd>S</kbd> 또는 <kbd>↓</kbd></td><td>감속</td></tr>
+<tr><td>목표로 저절로 가기</td><td colspan="2">「자동 접근」 단추 — 어려운 임무(자동 금지)에서는 목표 가까이에서만 돼요</td></tr>
+<tr><td>행성 살피기</td><td colspan="2">궤도에 들어간 뒤 「스캔」 단추</td></tr></table>
+<figure><img src="img/rocks.webp" alt="먼 구역에는 소행성이 떠다녀요. 부딪히면 선체가 깎이고, 0 이 되면 예인선이 끌고 가요(★1)." loading="lazy"><figcaption>먼 구역에는 소행성이 떠다녀요. 부딪히면 선체가 깎이고, 0 이 되면 예인선이 끌고 가요(★1).</figcaption></figure>
+<div class="box tip">연료가 20% 아래로 떨어지면 경고음이 나요. 아우렐·라주르·루벨 같은 가스 행성 궤도에 머물면 연료가 조금씩 차고, 연료가 바닥나면 예인선이 목표까지 끌어 주지만 별은 1개, 보상은 절반이에요.</div>
+
+<h2 id="hangar"><b>03 · HANGAR</b>격납고 · 우주선 · 강화</h2>
+<figure><img src="img/hangar.webp" alt="격납고 — 왼쪽 우주선 목록, 가운데 내 우주선, 오른쪽 강화 4가지." loading="lazy"><figcaption>격납고 — 왼쪽 우주선 목록, 가운데 내 우주선, 오른쪽 강화 4가지.</figcaption></figure>
+<h3>우주선 10종 <small>숫자는 한빛 정찰형 기본값과 비교한 것</small></h3>
+<table><tr><th>우주선</th><th>값</th><th>속도</th><th>연료</th><th>스캔</th><th>화물</th></tr><tr><td><b>한빛 정찰형</b><br><small>빠르고 날렵해요</small></td><td>처음부터</td><td>+10%</td><td>보통</td><td>보통</td><td>보통</td></tr><tr><td><b>꼬마 셔틀</b><br><small>작고 다루기 쉬워요</small></td><td>◈800</td><td>-10%</td><td>+10%</td><td>-10%</td><td>-20%</td></tr><tr><td><b>화물 탐사선</b><br><small>화물칸이 크고 느려요</small></td><td>◈1,200</td><td>-20%</td><td>+30%</td><td>-10%</td><td>+100%</td></tr><tr><td><b>고리형 탐사선</b><br><small>스캔이 빠르고 연비가 좋아요</small></td><td>◈2,000 · ★5</td><td>보통</td><td>+20%</td><td>+30%</td><td>보통</td></tr><tr><td><b>구조 견인선</b><br><small>구조 임무 보상 +30%</small></td><td>◈3,500 · ★10</td><td>-10%</td><td>+10%</td><td>보통</td><td>+20%</td></tr><tr><td><b>심우주 채굴선</b><br><small>채집 임무 2배</small></td><td>◈3,500 · ★10</td><td>-20%</td><td>+20%</td><td>-10%</td><td>+60%</td></tr><tr><td><b>쌍둥이 레이서</b><br><small>가장 빠르지만 연료를 많이 써요</small></td><td>◈5,000 · ★15</td><td>+50%</td><td>-20%</td><td>보통</td><td>-30%</td></tr><tr><td><b>태양돛 범선</b><br><small>별 가까이에서 연료가 차요</small></td><td>◈5,000 · ★20</td><td>보통</td><td>보통</td><td>+10%</td><td>-10%</td></tr><tr><td><b>심우주 연구선</b><br><small>스캔 최강, 숨은 행성을 찾아요</small></td><td>◈8,000 · ★30</td><td>-10%</td><td>+20%</td><td>+60%</td><td>-10%</td></tr><tr><td><b>한빛 기함</b><br><small>모든 능력이 최고예요</small></td><td>◈15,000 · ★45</td><td>+30%</td><td>+40%</td><td>+40%</td><td>+50%</td></tr></table>
+<h3>강화 4가지 <small>1단계 → 4단계</small></h3>
+<table><tr><th>부위</th><th>1</th><th>2</th><th>3</th><th>4</th></tr><tr><td><b>엔진</b><br><small>최고 속도와 가속</small></td><td>38km/s</td><td>46km/s</td><td>56km/s</td><td>66km/s</td></tr><tr><td><b>연료통</b><br><small>한 번에 갈 수 있는 거리</small></td><td>100</td><td>140</td><td>190</td><td>250</td></tr><tr><td><b>스캐너</b><br><small>스캔 속도와 감지 거리</small></td><td>1.4초</td><td>1.1초</td><td>0.85초</td><td>0.6초</td></tr><tr><td><b>선체</b><br><small>화물 칸과 튼튼함</small></td><td>2개</td><td>3개</td><td>4개</td><td>6개</td></tr></table>
+<p>강화 값은 단계마다 「◈ 300 × 지금 단계 × 우주선 등급」 크레딧과 부품 「지금 단계」개예요. 네 부위 단계의 평균이 2, 3, 4 가 될 때마다 우주선 그림이 바뀌어요.</p>
+<div class="box tip"><b>추천 순서</b> — ① <b>연료통</b>(예인되는 일을 줄여 별을 지켜요) → ② <b>엔진</b>(빨리 도착해야 ★★★) → ③ <b>스캐너</b>(관측 임무가 빨라져요) → ④ <b>선체</b>(배달·채집이 많아질 때). 크레딧이 모이면 <b>고리형 탐사선</b>(◈2,000 · ★5)이 쓰기 편해요.</div>
+
+<h2 id="star"><b>04 · STARS</b>별 3개 받는 법</h2>
+<figure><img src="img/result.webp" alt="결과 화면 — 별, 보상, 새로 열린 것이 나와요. 같은 임무를 다시 하면 더 좋은 기록만 남아요." loading="lazy"><figcaption>결과 화면 — 별, 보상, 새로 열린 것이 나와요. 같은 임무를 다시 하면 더 좋은 기록만 남아요.</figcaption></figure>
+<ul class="clean"><li><b>비행 임무</b>(발견·관측·배달·구조·채집): 제한 시간의 60% 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면 ★★★</li>
+<li><b>천체 사진</b>: 제한 시간의 60% 안에, 틀린 사진 없이 ★★★</li>
+<li><b>기지 생존</b>: 끝까지 버티고 건물 6채 이상이면 ★★★</li>
+<li><b>웜홀·블랙홀</b>: 제한 시간의 60% 안에, 한 번도 안 부딪히거나 빨간 띠에 안 들어가면 ★★★</li></ul>
+
+<h2 id="zones"><b>05 · ZONES</b>구역 열기</h2>
+<figure><img src="img/galaxy.webp" alt="3D 은하 지도 — 성계를 고르고 「워프」로 건너가요. 잠긴 곳은 🔒." loading="lazy"><figcaption>3D 은하 지도 — 성계를 고르고 「워프」로 건너가요. 잠긴 곳은 🔒.</figcaption></figure>
+<table><tr><th>구역</th><th>이름</th><th>여는 방법</th></tr><tr><td>구역 1</td><td>태양계</td><td>처음부터</td></tr><tr><td>구역 2</td><td>오리온 지류의 이웃 별들</td><td>★ 12개</td></tr><tr><td>구역 3</td><td>페르세우스 팔</td><td>★ 30개</td></tr><tr><td>구역 4</td><td>방패-센타우루스 팔</td><td>★ 50개</td></tr><tr><td>구역 5</td><td>웜홀 너머 먼 팔</td><td>★ 70개 + 웜홀 W-1 통과</td></tr><tr><td>구역 6</td><td>은하 중심</td><td>『은하 중심의 신호』(m48) 끝내기</td></tr></table>
+<figure><img src="img/board.webp" alt="임무 게시판 — 위쪽 탭으로 구역을 고르고, 아직 안 해 본 임무에는 NEW 가 붙어요." loading="lazy"><figcaption>임무 게시판 — 위쪽 탭으로 구역을 고르고, 아직 안 해 본 임무에는 NEW 가 붙어요.</figcaption></figure>
+
+<h2 id="missions"><b>06 · MISSIONS</b>임무 56개</h2>
+<p>앞 임무를 끝내야 다음 임무가 열려요. 「정답·요령 보기」를 누르면 요령과 별 3개 조건이 보여요.</p>
+<section class="zone" id="z1"><h3>구역 1 · 태양계 <small>22개</small></h3><div class="grid"><article class="ms"><header><span class="ic">🛰</span><div><h4>조종 연습</h4><small>발견 · 제한 2분 · 보상 ◈300 · ⚙1</small></div></header>
+<p class="goal">세레아에 가까이 가서 신호를 잡으세요</p><p class="hard">⚠ 조종 연습: 길잡이를 따라 직접 조종 · 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종</p>
+<details><summary>정답·요령 보기</summary><p>목표 신호에 가까이 가면 끝나요. 엔진을 강화하면 빨리 도착해요.</p><p class="rule"><b>1분 12초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>세레아 정밀 관측</h4><small>관측 · 제한 2분 · 보상 ◈400 · ⚙1</small></div></header>
+<p class="goal">세레아 궤도에 들어가 스캔하세요</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 12초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🛰</span><div><h4>얼음의 별</h4><small>발견 · 제한 2분 · 보상 ◈400 · ⚙1</small></div></header>
+<p class="goal">니발리스에 가까이 가서 신호를 잡으세요</p><p class="hard">⚠ 소행성 6개</p>
+<details><summary>정답·요령 보기</summary><p>목표 신호에 가까이 가면 끝나요. 엔진을 강화하면 빨리 도착해요.</p><p class="rule"><b>1분 12초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>고리 가스 아우렐</h4><small>관측 · 제한 2분 30초 · 보상 ◈500 · ⚙2</small></div></header>
+<p class="goal">아우렐 궤도에 들어가 스캔하세요</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 30초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 30초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>붉은 모래 솔라크</h4><small>관측 · 제한 2분 30초 · 보상 ◈500 · ⚙2</small></div></header>
+<p class="goal">솔라크 궤도에 들어가 스캔하세요</p><p class="hard">⚠ 소행성 12개</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 30초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 30초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🏕</span><div><h4>세레아 개척 기지</h4><small>기지 생존 · 제한 0초 · 보상 ◈1,200 · ⚙3</small></div></header>
+<p class="goal">세레아에 기지를 세우고 12일을 버티세요</p>
+<details><summary>정답·요령 보기</summary><p>행성에 내려 기지를 지켜요. 첫날부터 송신탑·온실 같은 건물을 하나씩 늘려요.</p><p class="rule">기지를 끝까지 지키면 ★1 · 건물 4채 이상 ★★ · <b>6채 이상 ★★★</b></p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>푸른 거성 라주르</h4><small>관측 · 제한 3분 · 보상 ◈600 · ⚙2</small></div></header>
+<p class="goal">라주르 궤도에 들어가 스캔하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 10개</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>포자의 밀림</h4><small>관측 · 제한 3분 · 보상 ◈600 · ⚙2</small></div></header>
+<p class="goal">베스페라 궤도에 들어가 스캔하세요</p><p class="hard">⚠ 소행성 12개</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>폭풍의 루벨</h4><small>관측 · 제한 2분 30초 · 보상 ◈700 · ⚙2</small></div></header>
+<p class="goal">루벨 궤도에 들어가 스캔하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 10개</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 30초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 30초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🏕</span><div><h4>화산의 별 이그니스</h4><small>기지 생존 · 제한 0초 · 보상 ◈2,000 · ⚙4</small></div></header>
+<p class="goal">이그니스에 기지를 세우고 12일을 버티세요</p>
+<details><summary>정답·요령 보기</summary><p>행성에 내려 기지를 지켜요. 첫날부터 송신탑·온실 같은 건물을 하나씩 늘려요.</p><p class="rule">기지를 끝까지 지키면 ★1 · 건물 4채 이상 ★★ · <b>6채 이상 ★★★</b></p></details></article><article class="ms"><header><span class="ic">⛽</span><div><h4>아우렐 가스 퍼 오기</h4><small>채집 · 제한 2분 30초 · 보상 ◈600 · ⚙2</small></div></header>
+<p class="goal">아우렐 궤도에서 8초 버티며 가스를 퍼 오세요</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어가 <b>8초</b> 동안 머물면 채집이 끝나요. 궤도를 벗어나면 처음부터 다시 세요.</p><p class="rule"><b>1분 30초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 30초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">📦</span><div><h4>니발리스 보급품</h4><small>배달 · 제한 2분 30초 · 보상 ◈600 · ⚙2</small></div></header>
+<p class="goal">화물 2칸을 니발리스 궤도까지 옮기세요</p>
+<details><summary>정답·요령 보기</summary><p>화물을 싣고 목표 행성 궤도에 들어가면 끝나요. 선체(화물 칸)를 강화해 두면 편해요.</p><p class="rule"><b>1분 30초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 30초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🆘</span><div><h4>솔라크 조난 신호</h4><small>구조 · 제한 2분 30초 · 보상 ◈700 · ⚙2</small></div></header>
+<p class="goal">솔라크 궤도에서 4초 동안 도킹하세요</p><p class="hard">⚠ 소행성 12개</p>
+<details><summary>정답·요령 보기</summary><p>조난선이 있는 행성 궤도에 들어가 <b>4초</b> 동안 머물러 끌어 와요. 궤도를 벗어나면 처음부터 다시 세요. 구조 견인선은 구조 보상이 30% 더 많아요.</p><p class="rule"><b>1분 30초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 30초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">📦</span><div><h4>베스페라 의약품</h4><small>배달 · 제한 3분 · 보상 ◈900 · ⚙3</small></div></header>
+<p class="goal">화물 4칸을 베스페라 궤도까지 옮기세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 18개 · 연료가 30% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>화물을 싣고 목표 행성 궤도에 들어가면 끝나요. 선체(화물 칸)를 강화해 두면 편해요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">⛽</span><div><h4>루벨 폭풍 가스</h4><small>채집 · 제한 3분 · 보상 ◈900 · ⚙3</small></div></header>
+<p class="goal">루벨 궤도에서 12초 버티며 가스를 퍼 오세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 18개 · 연료가 30% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어가 <b>12초</b> 동안 머물면 채집이 끝나요. 궤도를 벗어나면 처음부터 다시 세요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🆘</span><div><h4>녹티스 조난선</h4><small>구조 · 제한 2분 40초 · 보상 ◈1,000 · ⚙3</small></div></header>
+<p class="goal">녹티스 궤도에서 4초 동안 도킹하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 18개 · 연료가 30% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>조난선이 있는 행성 궤도에 들어가 <b>4초</b> 동안 머물러 끌어 와요. 궤도를 벗어나면 처음부터 다시 세요. 구조 견인선은 구조 보상이 30% 더 많아요.</p><p class="rule"><b>1분 36초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 40초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">📷</span><div><h4>태양의 흑점</h4><small>천체 사진 · 제한 1분 30초 · 보상 ◈400 · ⚙1</small></div></header>
+<p class="goal">태양(주계열성)을 ×4 이상 당겨, 맞는 파장으로 찍으세요</p>
+<details><summary>정답·요령 보기</summary><p>태양(주계열성) 를 <b>×4 이상</b> 당기고 <b>가시광</b> 으로 찍어요.</p><p class="rule"><b>54초 안에, 틀린 사진 없이</b> 맞히면 ★★★ · 1분 30초 안이거나 틀린 사진 1장까지 ★★</p></details></article><article class="ms"><header><span class="ic">📷</span><div><h4>베텔게우스의 먼지</h4><small>천체 사진 · 제한 2분 · 보상 ◈500 · ⚙1</small></div></header>
+<p class="goal">베텔게우스(적색 초거성)을 ×4 이상 당겨, 맞는 파장으로 찍으세요</p>
+<details><summary>정답·요령 보기</summary><p>베텔게우스(적색 초거성) 를 <b>×4 이상</b> 당기고 <b>적외선</b> 으로 찍어요.</p><p class="rule"><b>1분 12초 안에, 틀린 사진 없이</b> 맞히면 ★★★ · 2분 안이거나 틀린 사진 1장까지 ★★</p></details></article><article class="ms"><header><span class="ic">📷</span><div><h4>먼지 속 아기 별</h4><small>천체 사진 · 제한 2분 · 보상 ◈600 · ⚙2</small></div></header>
+<p class="goal">리겔(성운)을 ×6 이상 당겨, 맞는 파장으로 찍으세요</p>
+<details><summary>정답·요령 보기</summary><p>리겔(성운) 를 <b>×6 이상</b> 당기고 <b>적외선</b> 으로 찍어요.</p><p class="rule"><b>1분 12초 안에, 틀린 사진 없이</b> 맞히면 ★★★ · 2분 안이거나 틀린 사진 1장까지 ★★</p></details></article><article class="ms"><header><span class="ic">📷</span><div><h4>시리우스 B는 뜨거워</h4><small>천체 사진 · 제한 2분 · 보상 ◈600 · ⚙2</small></div></header>
+<p class="goal">시리우스 B(백색 왜성)을 ×8 이상 당겨, 맞는 파장으로 찍으세요</p>
+<details><summary>정답·요령 보기</summary><p>시리우스 B(백색 왜성) 를 <b>×8 이상</b> 당기고 <b>X선</b> 으로 찍어요.</p><p class="rule"><b>1분 12초 안에, 틀린 사진 없이</b> 맞히면 ★★★ · 2분 안이거나 틀린 사진 1장까지 ★★</p></details></article><article class="ms"><header><span class="ic">📷</span><div><h4>초신성 잔해</h4><small>천체 사진 · 제한 2분 30초 · 보상 ◈800 · ⚙2</small></div></header>
+<p class="goal">베텔게우스(초신성)을 ×4 이상 당겨, 맞는 파장으로 찍으세요</p>
+<details><summary>정답·요령 보기</summary><p>베텔게우스(초신성) 를 <b>×4 이상</b> 당기고 <b>X선</b> 으로 찍어요.</p><p class="rule"><b>1분 30초 안에, 틀린 사진 없이</b> 맞히면 ★★★ · 2분 30초 안이거나 틀린 사진 1장까지 ★★</p></details></article><article class="ms"><header><span class="ic">📷</span><div><h4>등대 같은 중성자별</h4><small>천체 사진 · 제한 2분 30초 · 보상 ◈900 · ⚙3</small></div></header>
+<p class="goal">리겔(중성자별)을 ×10 이상 당겨, 맞는 파장으로 찍으세요</p>
+<details><summary>정답·요령 보기</summary><p>리겔(중성자별) 를 <b>×10 이상</b> 당기고 <b>전파</b> 으로 찍어요.</p><p class="rule"><b>1분 30초 안에, 틀린 사진 없이</b> 맞히면 ★★★ · 2분 30초 안이거나 틀린 사진 1장까지 ★★</p></details></article></div></section><section class="zone" id="z2"><h3>구역 2 · 오리온 지류의 이웃 별들 <small>8개</small></h3><div class="grid"><article class="ms"><header><span class="ic">🛰</span><div><h4>알파 센타우리 첫 발견</h4><small>발견 · 제한 2분 30초 · 보상 ◈900 · ⚙2</small></div></header>
+<p class="goal">세움-2에 가까이 가서 신호를 잡으세요</p><p class="hard">⚠ 소행성 8개</p>
+<details><summary>정답·요령 보기</summary><p>목표 신호에 가까이 가면 끝나요. 엔진을 강화하면 빨리 도착해요.</p><p class="rule"><b>1분 30초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 30초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>두 해 아래 가스 거인</h4><small>관측 · 제한 3분 · 보상 ◈900 · ⚙2</small></div></header>
+<p class="goal">이린-8 궤도에 들어가 스캔하세요</p><p class="hard">⚠ 소행성 8개</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">📦</span><div><h4>센타우리 개척민 보급</h4><small>배달 · 제한 3분 · 보상 ◈1,000 · ⚙2</small></div></header>
+<p class="goal">화물 2칸을 아론-1 궤도까지 옮기세요</p><p class="hard">⚠ 소행성 10개</p>
+<details><summary>정답·요령 보기</summary><p>화물을 싣고 목표 행성 궤도에 들어가면 끝나요. 선체(화물 칸)를 강화해 두면 편해요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🛰</span><div><h4>시리우스의 첫 행성</h4><small>발견 · 제한 2분 30초 · 보상 ◈900 · ⚙2</small></div></header>
+<p class="goal">베사-2에 가까이 가서 신호를 잡으세요</p><p class="hard">⚠ 소행성 10개</p>
+<details><summary>정답·요령 보기</summary><p>목표 신호에 가까이 가면 끝나요. 엔진을 강화하면 빨리 도착해요.</p><p class="rule"><b>1분 30초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 30초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">⛽</span><div><h4>시리우스 가스 채집</h4><small>채집 · 제한 3분 · 보상 ◈1,000 · ⚙2</small></div></header>
+<p class="goal">세움-3 궤도에서 10초 버티며 가스를 퍼 오세요</p><p class="hard">⚠ 소행성 10개</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어가 <b>10초</b> 동안 머물면 채집이 끝나요. 궤도를 벗어나면 처음부터 다시 세요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🆘</span><div><h4>바너드 별 조난선</h4><small>구조 · 제한 3분 · 보상 ◈1,100 · ⚙3</small></div></header>
+<p class="goal">엘미타-5 궤도에서 5초 동안 도킹하세요</p><p class="hard">⚠ 소행성 12개</p>
+<details><summary>정답·요령 보기</summary><p>조난선이 있는 행성 궤도에 들어가 <b>5초</b> 동안 머물러 끌어 와요. 궤도를 벗어나면 처음부터 다시 세요. 구조 견인선은 구조 보상이 30% 더 많아요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>붉은 왜성의 행성</h4><small>관측 · 제한 3분 · 보상 ◈1,000 · ⚙2</small></div></header>
+<p class="goal">네테오-6 궤도에 들어가 스캔하세요</p><p class="hard">⚠ 소행성 12개</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🏕</span><div><h4>센타우리 개척 기지</h4><small>기지 생존 · 제한 0초 · 보상 ◈2,500 · ⚙4</small></div></header>
+<p class="goal">시리아-9에 기지를 세우고 12일을 버티세요</p>
+<details><summary>정답·요령 보기</summary><p>행성에 내려 기지를 지켜요. 첫날부터 송신탑·온실 같은 건물을 하나씩 늘려요.</p><p class="rule">기지를 끝까지 지키면 ★1 · 건물 4채 이상 ★★ · <b>6채 이상 ★★★</b></p></details></article></div></section><section class="zone" id="z3"><h3>구역 3 · 페르세우스 팔 <small>8개</small></h3><div class="grid"><article class="ms"><header><span class="ic">🛰</span><div><h4>페르세우스 팔 첫 발견</h4><small>발견 · 제한 2분 30초 · 보상 ◈1,400 · ⚙3</small></div></header>
+<p class="goal">라나-2에 가까이 가서 신호를 잡으세요</p><p class="hard">⚠ 소행성 12개</p>
+<details><summary>정답·요령 보기</summary><p>목표 신호에 가까이 가면 끝나요. 엔진을 강화하면 빨리 도착해요.</p><p class="rule"><b>1분 30초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 30초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>푸른 거성의 고리</h4><small>관측 · 제한 3분 · 보상 ◈1,400 · ⚙3</small></div></header>
+<p class="goal">리스-8 궤도에 들어가 스캔하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 14개</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">📦</span><div><h4>벨라리온 연구소 보급</h4><small>배달 · 제한 3분 · 보상 ◈1,500 · ⚙3</small></div></header>
+<p class="goal">화물 3칸을 네미타-6 궤도까지 옮기세요</p><p class="hard">⚠ 소행성 14개</p>
+<details><summary>정답·요령 보기</summary><p>화물을 싣고 목표 행성 궤도에 들어가면 끝나요. 선체(화물 칸)를 강화해 두면 편해요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🆘</span><div><h4>벨라리온 조난 신호</h4><small>구조 · 제한 3분 · 보상 ◈1,600 · ⚙3</small></div></header>
+<p class="goal">하르-9 궤도에서 5초 동안 도킹하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 14개</p>
+<details><summary>정답·요령 보기</summary><p>조난선이 있는 행성 궤도에 들어가 <b>5초</b> 동안 머물러 끌어 와요. 궤도를 벗어나면 처음부터 다시 세요. 구조 견인선은 구조 보상이 30% 더 많아요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">⛽</span><div><h4>카일룸 붉은 가스</h4><small>채집 · 제한 3분 · 보상 ◈1,500 · ⚙3</small></div></header>
+<p class="goal">오미타-7 궤도에서 10초 버티며 가스를 퍼 오세요</p><p class="hard">⚠ 소행성 14개</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어가 <b>10초</b> 동안 머물면 채집이 끝나요. 궤도를 벗어나면 처음부터 다시 세요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🛰</span><div><h4>늙은 별의 행성들</h4><small>발견 · 제한 2분 30초 · 보상 ◈1,400 · ⚙3</small></div></header>
+<p class="goal">엘미-1에 가까이 가서 신호를 잡으세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 16개</p>
+<details><summary>정답·요령 보기</summary><p>목표 신호에 가까이 가면 끝나요. 엔진을 강화하면 빨리 도착해요.</p><p class="rule"><b>1분 30초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 30초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>카일룸 영구 암흑</h4><small>관측 · 제한 3분 · 보상 ◈1,500 · ⚙3</small></div></header>
+<p class="goal">칼아론-4 궤도에 들어가 스캔하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 16개</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🏕</span><div><h4>아르케 개척 기지</h4><small>기지 생존 · 제한 0초 · 보상 ◈3,800 · ⚙5</small></div></header>
+<p class="goal">엘루온-5에 기지를 세우고 12일을 버티세요</p>
+<details><summary>정답·요령 보기</summary><p>행성에 내려 기지를 지켜요. 첫날부터 송신탑·온실 같은 건물을 하나씩 늘려요.</p><p class="rule">기지를 끝까지 지키면 ★1 · 건물 4채 이상 ★★ · <b>6채 이상 ★★★</b></p></details></article></div></section><section class="zone" id="z4"><h3>구역 4 · 방패-센타우루스 팔 <small>9개</small></h3><div class="grid"><article class="ms"><header><span class="ic">🛰</span><div><h4>방패-센타우루스 팔 첫 발견</h4><small>발견 · 제한 2분 40초 · 보상 ◈2,100 · ⚙4</small></div></header>
+<p class="goal">이린-2에 가까이 가서 신호를 잡으세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 16개 · 연료가 20% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>목표 신호에 가까이 가면 끝나요. 엔진을 강화하면 빨리 도착해요.</p><p class="rule"><b>1분 36초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 40초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>백색 왜성 곁 얼음 거성</h4><small>관측 · 제한 3분 · 보상 ◈2,100 · ⚙4</small></div></header>
+<p class="goal">바벨-3 궤도에 들어가 스캔하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 16개 · 연료가 20% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 48초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">📦</span><div><h4>노바레 쌍성 보급로</h4><small>배달 · 제한 3분 20초 · 보상 ◈2,300 · ⚙4</small></div></header>
+<p class="goal">화물 4칸을 리스-1 궤도까지 옮기세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 18개 · 연료가 20% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>화물을 싣고 목표 행성 궤도에 들어가면 끝나요. 선체(화물 칸)를 강화해 두면 편해요.</p><p class="rule"><b>2분 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 20초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🆘</span><div><h4>노바레 조난선</h4><small>구조 · 제한 3분 20초 · 보상 ◈2,400 · ⚙4</small></div></header>
+<p class="goal">칼시리아-4 궤도에서 6초 동안 도킹하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 18개 · 연료가 20% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>조난선이 있는 행성 궤도에 들어가 <b>6초</b> 동안 머물러 끌어 와요. 궤도를 벗어나면 처음부터 다시 세요. 구조 견인선은 구조 보상이 30% 더 많아요.</p><p class="rule"><b>2분 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 20초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">⛽</span><div><h4>엘리온 고리 가스</h4><small>채집 · 제한 3분 20초 · 보상 ◈2,300 · ⚙4</small></div></header>
+<p class="goal">루온-8 궤도에서 12초 버티며 가스를 퍼 오세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 18개 · 연료가 20% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어가 <b>12초</b> 동안 머물면 채집이 끝나요. 궤도를 벗어나면 처음부터 다시 세요.</p><p class="rule"><b>2분 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 20초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🛰</span><div><h4>엘리온 깊은 곳</h4><small>발견 · 제한 2분 40초 · 보상 ◈2,100 · ⚙4</small></div></header>
+<p class="goal">네베사-6에 가까이 가서 신호를 잡으세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 20개 · 연료가 20% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>목표 신호에 가까이 가면 끝나요. 엔진을 강화하면 빨리 도착해요.</p><p class="rule"><b>1분 36초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 40초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🆘</span><div><h4>엘리온 화산 구조</h4><small>구조 · 제한 3분 20초 · 보상 ◈2,600 · ⚙5</small></div></header>
+<p class="goal">노드-9 궤도에서 6초 동안 도킹하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 20개 · 연료가 20% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>조난선이 있는 행성 궤도에 들어가 <b>6초</b> 동안 머물러 끌어 와요. 궤도를 벗어나면 처음부터 다시 세요. 구조 견인선은 구조 보상이 30% 더 많아요.</p><p class="rule"><b>2분 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 20초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🏕</span><div><h4>노바레 개척 기지</h4><small>기지 생존 · 제한 0초 · 보상 ◈5,600 · ⚙6</small></div></header>
+<p class="goal">엘미-2에 기지를 세우고 12일을 버티세요</p>
+<details><summary>정답·요령 보기</summary><p>행성에 내려 기지를 지켜요. 첫날부터 송신탑·온실 같은 건물을 하나씩 늘려요.</p><p class="rule">기지를 끝까지 지키면 ★1 · 건물 4채 이상 ★★ · <b>6채 이상 ★★★</b></p></details></article><article class="ms"><header><span class="ic">🌀</span><div><h4>웜홀 W-1 통과</h4><small>웜홀 통과 · 제한 2분 · 보상 ◈3,000 · ⚙6</small></div></header>
+<p class="goal">웜홀 W-1에 들어가 빛의 고리 6개를 지나세요</p>
+<details><summary>정답·요령 보기</summary><p>W 를 꾹 눌러 들어간 뒤, 마우스나 방향키로 빛의 고리 6개 가운데를 지나가요.</p><p class="rule"><b>1분 12초 안에, 벽에 한 번도 안 부딪히면</b> ★★★ · 2분 안이거나 2번까지 부딪히면 ★★</p></details></article></div></section><section class="zone" id="z5"><h3>구역 5 · 웜홀 너머 먼 팔 <small>8개</small></h3><div class="grid"><article class="ms"><header><span class="ic">🛰</span><div><h4>미라벨의 첫 행성</h4><small>발견 · 제한 2분 50초 · 보상 ◈2,400 · ⚙4</small></div></header>
+<p class="goal">리스-2에 가까이 가서 신호를 잡으세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 20개 · 연료가 30% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>목표 신호에 가까이 가면 끝나요. 엔진을 강화하면 빨리 도착해요.</p><p class="rule"><b>1분 42초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 50초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>푸른 거성의 폭풍</h4><small>관측 · 제한 2분 50초 · 보상 ◈2,400 · ⚙4</small></div></header>
+<p class="goal">엘시리아-5 궤도에 들어가 스캔하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 20개 · 연료가 30% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>1분 42초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 50초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">📦</span><div><h4>먼 팔 정거장 보급</h4><small>배달 · 제한 3분 10초 · 보상 ◈2,600 · ⚙5</small></div></header>
+<p class="goal">화물 4칸을 칼이린-4 궤도까지 옮기세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 22개 · 연료가 30% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>화물을 싣고 목표 행성 궤도에 들어가면 끝나요. 선체(화물 칸)를 강화해 두면 편해요.</p><p class="rule"><b>1분 54초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 10초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🆘</span><div><h4>미라벨 얼음 행성 구조</h4><small>구조 · 제한 3분 30초 · 보상 ◈2,800 · ⚙5</small></div></header>
+<p class="goal">하르-3 궤도에서 6초 동안 도킹하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 22개 · 연료가 30% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>조난선이 있는 행성 궤도에 들어가 <b>6초</b> 동안 머물러 끌어 와요. 궤도를 벗어나면 처음부터 다시 세요. 구조 견인선은 구조 보상이 30% 더 많아요.</p><p class="rule"><b>2분 6초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 30초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🛰</span><div><h4>루미나의 붉은 빛</h4><small>발견 · 제한 2분 50초 · 보상 ◈2,400 · ⚙4</small></div></header>
+<p class="goal">오토-2에 가까이 가서 신호를 잡으세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 22개 · 연료가 30% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>목표 신호에 가까이 가면 끝나요. 엔진을 강화하면 빨리 도착해요.</p><p class="rule"><b>1분 42초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 2분 50초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">⛽</span><div><h4>루미나 가스 채집</h4><small>채집 · 제한 3분 10초 · 보상 ◈2,600 · ⚙5</small></div></header>
+<p class="goal">리스-3 궤도에서 12초 버티며 가스를 퍼 오세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 24개 · 연료가 30% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어가 <b>12초</b> 동안 머물면 채집이 끝나요. 궤도를 벗어나면 처음부터 다시 세요.</p><p class="rule"><b>1분 54초 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 10초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article><article class="ms"><header><span class="ic">🏕</span><div><h4>루미나 개척 기지</h4><small>기지 생존 · 제한 0초 · 보상 ◈6,000 · ⚙6</small></div></header>
+<p class="goal">노드-1에 기지를 세우고 12일을 버티세요</p>
+<details><summary>정답·요령 보기</summary><p>행성에 내려 기지를 지켜요. 첫날부터 송신탑·온실 같은 건물을 하나씩 늘려요.</p><p class="rule">기지를 끝까지 지키면 ★1 · 건물 4채 이상 ★★ · <b>6채 이상 ★★★</b></p></details></article><article class="ms"><header><span class="ic">🔭</span><div><h4>은하 중심의 신호</h4><small>관측 · 제한 3분 20초 · 보상 ◈3,200 · ⚙6</small></div></header>
+<p class="goal">루온-9 궤도에 들어가 스캔하세요</p><p class="hard">⚠ 자동 접근이 잠겨 있어 목표 가까이까지 손으로 조종 · 소행성 24개 · 연료가 30% 더 빨리 닳음</p>
+<details><summary>정답·요령 보기</summary><p>목표 행성 궤도에 들어간 뒤 스캔 단추를 눌러 끝까지 기다려요. 스캐너를 강화하면 빨라요.</p><p class="rule"><b>2분 안에, 연료 30% 넘게 남기고, 소행성에 안 부딪히면</b> ★★★ · 3분 20초 안이거나 연료 30% 넘게 남기면 ★★ · 예인되면 ★</p></details></article></div></section><section class="zone" id="z6"><h3>구역 6 · 은하 중심 <small>1개</small></h3><div class="grid"><article class="ms"><header><span class="ic">🕳</span><div><h4>사건의 지평선</h4><small>블랙홀 궤도 · 제한 2분 · 보상 ◈5,000 · ⚙8</small></div></header>
+<p class="goal">궁수자리 A* 곁 초록 궤도 띠 안에서 40초를 버티세요</p>
+<details><summary>정답·요령 보기</summary><p>스페이스를 눌렀다 뗐다 하며 초록 궤도 띠 안에 머물러요. 꾹 누르면 너무 멀어지고, 떼고 있으면 빨려 들어가요.</p><p class="rule"><b>1분 12초 안에, 빨간 띠에 한 번도 안 들어가면</b> ★★★ · 2분 안이거나 3번까지 ★★</p></details></article></div></section>
+
+<h2 id="scope"><b>07 · TELESCOPE</b>망원경 · 별의 일생</h2>
+<figure><img src="img/scope.webp" alt="망원경 — 아래에서 별을 고르고, 배율을 당기고, 파장을 바꿔 찍어요." loading="lazy"><figcaption>망원경 — 아래에서 별을 고르고, 배율을 당기고, 파장을 바꿔 찍어요.</figcaption></figure>
+<ul class="clean"><li><b>가시광</b> — 별의 표면과 색, 흑점을 볼 때 좋아요</li><li><b>적외선</b> — 차가운 먼지와 먼지 속에 숨은 아기 별을 볼 때 좋아요</li><li><b>전파</b> — 빠르게 도는 중성자별의 맥박과 차가운 수소를 볼 때 좋아요</li><li><b>X선</b> — 수백만 도로 뜨거운 가스(초신성 잔해, 백색 왜성)를 볼 때 좋아요</li></ul>
+<table><tr><th>사진 임무</th><th>찍을 별</th><th>정답</th></tr><tr><td>태양의 흑점</td><td>태양 (주계열성)</td><td><details><summary>보기</summary>×4 이상 · <b>가시광</b></details></td></tr><tr><td>베텔게우스의 먼지</td><td>베텔게우스 (적색 초거성)</td><td><details><summary>보기</summary>×4 이상 · <b>적외선</b></details></td></tr><tr><td>먼지 속 아기 별</td><td>리겔 (성운)</td><td><details><summary>보기</summary>×6 이상 · <b>적외선</b></details></td></tr><tr><td>시리우스 B는 뜨거워</td><td>시리우스 B (백색 왜성)</td><td><details><summary>보기</summary>×8 이상 · <b>X선</b></details></td></tr><tr><td>초신성 잔해</td><td>베텔게우스 (초신성)</td><td><details><summary>보기</summary>×4 이상 · <b>X선</b></details></td></tr><tr><td>등대 같은 중성자별</td><td>리겔 (중성자별)</td><td><details><summary>보기</summary>×10 이상 · <b>전파</b></details></td></tr></table>
+<div class="box tip">초신성 잔해(p5)는 망원경에서 <b>베텔게우스가 터지는 장면</b>을 지켜본 뒤에 열려요. 「빨리 감기」로 별의 일생을 돌려 보세요.</div>
+
+<h2 id="cosmic"><b>08 · COSMIC</b>웜홀 · 블랙홀 · 엔딩</h2>
+<div class="two"><figure><img src="img/worm.webp" alt="웜홀 W-1 — 빛의 고리 6개 가운데로 지나가요." loading="lazy"><figcaption>웜홀 W-1 — 빛의 고리 6개 가운데로 지나가요.</figcaption></figure><figure><img src="img/hole.webp" alt="사건의 지평선 — 초록 궤도 띠 안에 머물러요." loading="lazy"><figcaption>사건의 지평선 — 초록 궤도 띠 안에 머물러요.</figcaption></figure></div>
+<details><summary>웜홀 요령 보기</summary><p>★ 70개를 모으고 구역 4 의 두 임무를 끝내면 열려요. <kbd>W</kbd> 를 꾹 눌러 들어간 뒤, 다음 고리가 어디 있는지 미리 보고 천천히 옮겨 가요. 고리 가운데를 지나면 「통과!」가 나와요.</p></details>
+<details><summary>블랙홀 요령 보기</summary><p>중력이 계속 끌어당겨요. <kbd>스페이스</kbd>를 짧게 톡톡 눌러 초록 띠 안에 머물러요. 길게 누르면 바깥으로 튀어 나가고, 오래 떼면 빨간 띠로 빨려 들어가요. 끝까지 버티면 엔딩이 나와요.</p></details>
+
+<h2 id="more"><b>09 · MORE</b>그 밖에</h2>
+<ul class="clean"><li><b>자유 탐사</b>: 격납고의 「자유 탐사」로 마음대로 날아요. 날다 보면 조난 신호나 미확인 행성 신호가 떠서 그 자리에서 임무를 받아요. 처음 발견한 행성은 보상을 줘요.</li>
+<li><b>도감</b>: 다녀온 행성이 차곡차곡 쌓여요.</li>
+<li><b>은하 비행 놀이</b>: 예전 v8 의 자유 비행 놀이도 그대로 할 수 있어요.</li>
+<li><b>설정</b>: 소리 크기, 화면 흔들림, 발사 장면, 인트로·발사 영화 다시 보기.</li>
+<li><b>저장</b>: 이 브라우저(기기)에 저절로 저장돼요. 다른 기기나 다른 브라우저로 옮겨지지는 않아요.</li></ul>
+<figure><img src="img/atlas.webp" alt="행성 도감 — 117개 행성을 모아 보세요." loading="lazy"><figcaption>행성 도감 — 117개 행성을 모아 보세요.</figcaption></figure>
+</main>
+<footer>은하수 항해사 v9 · 임무와 성장 — 공략집</footer>
+</body></html>
